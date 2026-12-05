@@ -1,0 +1,417 @@
+{
+ "belt_vs_giza_as_seen": 1.1319324136640814,
+ "belt_vs_giza_mirrored": 1.1319324136640814,
+ "flip_needed": false,
+ "kink_giza_pct": 14.271828467494876,
+ "kink_belt_pct": 13.372318823546486,
+ "spacing_ratio_giza": 0.9576272398293865,
+ "spacing_ratio_belt": 1.0221085275619777,
+ "giza_span_m": 935.9389047913966,
+ "belt_span_deg": 2.7366303950662143,
+ "mags": {
+  "Alnitak": 1.74,
+  "Alnilam": 1.69,
+  "Mintaka": 2.25
+ },
+ "heights_m": {
+  "Khufu": 146.6,
+  "Khafre": 143.5,
+  "Menkaure": 65.0
+ },
+ "giza_line_azimuth_deg": 218.9251688479377,
+ "sky_null": {
+  "mag3.0_span6": {
+   "stars": 179,
+   "triplets": 23,
+   "as_good_or_better": 1,
+   "best": [
+    [
+     "Mintaka",
+     "Alnilam",
+     "Alnitak",
+     "Ori",
+     0.47
+    ],
+    [
+     "Alniyat",
+     "Antares",
+     "Paikauhale",
+     "Sco",
+     5.74
+    ],
+    [
+     "Shaula",
+     "",
+     "",
+     "Sco",
+     8.65
+    ],
+    [
+     "Lesath",
+     "",
+     "",
+     "Sco",
+     10.02
+    ],
+    [
+     "Shaula",
+     "Sargas",
+     "",
+     "Sco",
+     15.79
+    ],
+    [
+     "Lesath",
+     "Sargas",
+     "",
+     "Sco",
+     18.77
+    ],
+    [
+     "Mintaka",
+     "Hatysa",
+     "Alnilam",
+     "Ori",
+     20.19
+    ],
+    [
+     "Mintaka",
+     "Hatysa",
+     "Alnitak",
+     "Ori",
+     20.37
+    ],
+    [
+     "Shaula",
+     "Sargas",
+     "",
+     "Sco",
+     21.48
+    ],
+    [
+     "Sargas",
+     "",
+     "",
+     "Sco",
+     22.89
+    ],
+    [
+     "Lesath",
+     "Shaula",
+     "",
+     "Sco",
+     23.82
+    ],
+    [
+     "Hatysa",
+     "Alnilam",
+     "Alnitak",
+     "Ori",
+     23.92
+    ]
+   ]
+  },
+  "mag3.0_span10": {
+   "stars": 179,
+   "triplets": 114,
+   "as_good_or_better": 1,
+   "best": [
+    [
+     "Mintaka",
+     "Alnilam",
+     "Alnitak",
+     "Ori",
+     0.47
+    ],
+    [
+     "Fang",
+     "Dschubba",
+     "Acrab",
+     "Sco",
+     3.1
+    ],
+    [
+     "Dschubba",
+     "Alniyat",
+     "Paikauhale",
+     "Sco",
+     4.08
+    ],
+    [
+     "Alniyat",
+     "Antares",
+     "Paikauhale",
+     "Sco",
+     5.74
+    ],
+    [
+     "Kaus Media",
+     "Kaus Australis",
+     "Kaus Borealis",
+     "Sgr",
+     5.75
+    ],
+    [
+     "Caph",
+     "Cih",
+     "Ruchbah",
+     "Cas",
+     8.03
+    ],
+    [
+     "Shaula",
+     "",
+     "",
+     "Sco",
+     8.65
+    ],
+    [
+     "Hatysa",
+     "Alnilam",
+     "Saiph",
+     "Ori",
+     9.81
+    ],
+    [
+     "Lesath",
+     "",
+     "",
+     "Sco",
+     10.02
+    ],
+    [
+     "Fang",
+     "Alniyat",
+     "Paikauhale",
+     "Sco",
+     11.71
+    ],
+    [
+     "Rigel",
+     "Hatysa",
+     "Alnitak",
+     "Ori",
+     12.38
+    ],
+    [
+     "Acrux",
+     "",
+     "Mimosa",
+     "Cru",
+     12.87
+    ]
+   ]
+  },
+  "mag3.5_span6": {
+   "stars": 291,
+   "triplets": 71,
+   "as_good_or_better": 1,
+   "best": [
+    [
+     "Mintaka",
+     "Alnilam",
+     "Alnitak",
+     "Ori",
+     0.47
+    ],
+    [
+     "Alniyat",
+     "Antares",
+     "Paikauhale",
+     "Sco",
+     5.74
+    ],
+    [
+     "Adhara",
+     "Nganurganity",
+     "Wezen",
+     "CMa",
+     8.13
+    ],
+    [
+     "Shaula",
+     "",
+     "",
+     "Sco",
+     8.65
+    ],
+    [
+     "Schedar",
+     "Achird",
+     "Cih",
+     "Cas",
+     9.8
+    ],
+    [
+     "Lesath",
+     "",
+     "",
+     "Sco",
+     10.02
+    ],
+    [
+     "",
+     "Nunki",
+     "",
+     "Sgr",
+     12.09
+    ],
+    [
+     "Shaula",
+     "Sargas",
+     "",
+     "Sco",
+     15.79
+    ],
+    [
+     "",
+     "Adhara",
+     "Nganurganity",
+     "CMa",
+     16.18
+    ],
+    [
+     "",
+     "",
+     "",
+     "Car",
+     16.25
+    ],
+    [
+     "Adhara",
+     "Nganurganity",
+     "",
+     "CMa",
+     17.33
+    ],
+    [
+     "Adhara",
+     "",
+     "Wezen",
+     "CMa",
+     17.65
+    ]
+   ]
+  },
+  "mag3.5_span10": {
+   "stars": 291,
+   "triplets": 429,
+   "as_good_or_better": 2,
+   "best": [
+    [
+     "Mintaka",
+     "Alnilam",
+     "Alnitak",
+     "Ori",
+     0.47
+    ],
+    [
+     "",
+     "",
+     "",
+     "Cen",
+     0.7
+    ],
+    [
+     "Kaus Borealis",
+     "",
+     "",
+     "Sgr",
+     1.39
+    ],
+    [
+     "",
+     "",
+     "",
+     "Cen",
+     1.91
+    ],
+    [
+     "",
+     "Hatysa",
+     "Saiph",
+     "Ori",
+     2.34
+    ],
+    [
+     "",
+     "Adhara",
+     "Wezen",
+     "CMa",
+     2.55
+    ],
+    [
+     "Kaus Borealis",
+     "",
+     "Ascella",
+     "Sgr",
+     2.97
+    ],
+    [
+     "Imai",
+     "Acrux",
+     "",
+     "Cru",
+     3.05
+    ],
+    [
+     "Fang",
+     "Dschubba",
+     "Acrab",
+     "Sco",
+     3.1
+    ],
+    [
+     "Megrez",
+     "Alioth",
+     "Mizar",
+     "UMa",
+     3.11
+    ],
+    [
+     "Dschubba",
+     "Alniyat",
+     "Paikauhale",
+     "Sco",
+     4.08
+    ],
+    [
+     "",
+     "Adhara",
+     "",
+     "CMa",
+     4.36
+    ]
+   ]
+  }
+ },
+ "se_corners_khafre_off_line_m": 0.2991389159941491,
+ "centres_khafre_off_line_m": -35.05079168311639,
+ "rotation_needed_deg": -165.80251326754464,
+ "misfit_north_up_pct": 14.202829647428713,
+ "kink_pred_from_corner_line_pct": 14.393474315181335,
+ "belt_vs_corner_model_misfit": 1.13587648115545,
+ "epochs": [
+  {
+   "year": 2000,
+   "dec_alnilam": -1.2019200000000028,
+   "rotation_deg": -165.8025132675446,
+   "misfit_north_up": 14.202829647428795,
+   "tilt_deg": -126.92029271491545
+  },
+  {
+   "year": -2550,
+   "dec_alnilam": -14.912092451565316,
+   "rotation_deg": -145.62551083865168,
+   "misfit_north_up": 32.6105566915522,
+   "tilt_deg": -106.74329028602251
+  },
+  {
+   "year": -10500,
+   "dec_alnilam": -47.94091295903419,
+   "rotation_deg": -169.04425913371992,
+   "misfit_north_up": 11.028712883469495,
+   "tilt_deg": -130.16203858109077
+  }
+ ]
+}
