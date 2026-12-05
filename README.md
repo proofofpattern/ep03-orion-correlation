@@ -1,6 +1,6 @@
 # Proof of Pattern, Test 03: The Orion Correlation
 
-Are the three Giza pyramids a map of Orion's Belt? Full episode: https://youtu.be/ (link added on publish)
+Are the three Giza pyramids a map of Orion's Belt? Full episode: https://youtu.be/Dx2ogEhMrxw
 
 ## Verdict
 - **Shape: SIGNAL.** After moving, turning and resizing, the belt fits the pyramid centres with a misfit of 1.1%. Of 429 bright star trios in the sky (magnitude 3.5 or brighter, within 10 degrees), only 1 other fits as well.
